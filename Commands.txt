@@ -1,0 +1,2 @@
+dotnet build
+dotnet run --project ".\IB CS Application (Hybrid C# FE & Python BE)\IB CS Application (Hybrid C# FE & Python BE).csproj"
